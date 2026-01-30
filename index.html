@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Blackjack</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Blackjack Royale</h1>
+        </header>
+
+        <div class="table-area">
+            <div class="dealer-section">
+                <h2>Dealer <span id="dealer-score" class="score-badge">0</span></h2>
+                <div id="dealer-hand" class="cards-container">
+                    <!-- Dealer cards will go here -->
+                </div>
+            </div>
+
+            <div class="message-area">
+                <p id="game-status">Press "New Game" to start</p>
+            </div>
+
+            <div class="player-section">
+                <h2>Player <span id="player-score" class="score-badge">0</span></h2>
+                <div id="player-hand" class="cards-container">
+                    <!-- Player cards will go here -->
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-area">
+            <button id="deal-btn" class="btn primary">New Game</button>
+            <button id="hit-btn" class="btn action" disabled>Hit</button>
+            <button id="stand-btn" class="btn action" disabled>Stand</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
